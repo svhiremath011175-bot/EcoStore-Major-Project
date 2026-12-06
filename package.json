@@ -1,0 +1,21 @@
+{
+  "name": "ecoscan-ai-billing",
+  "version": "1.0.0",
+  "description": "EcoScan AI Billing — Smart Environmental Impact Scanner & Quick-Commerce App",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:backend": "cd backend && npm test",
+    "test": "node backend/tests/calculation.test.js"
+  },
+  "keywords": [
+    "ecoscan",
+    "sustainability",
+    "ecommerce",
+    "eco-tax",
+    "carbon-footprint",
+    "quick-commerce"
+  ],
+  "author": "EcoScan AI Team",
+  "license": "MIT"
+}

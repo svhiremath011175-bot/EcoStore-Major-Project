@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f8fafc"/></linearGradient>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+          <linearGradient id="hsBlue" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#005bbb"/>
+            <stop offset="100%" stop-color="#003366"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="400" fill="url(#bg)"/>
+        <ellipse cx="200" cy="365" rx="50" ry="12" fill="#94a3b8" opacity="0.25"/>
+
+        <g filter="url(#shadow)">
+          <!-- Asymmetric Cap -->
+          <path d="M 175 62 L 225 55 L 225 78 L 175 78 Z" fill="url(#hsBlue)"/>
+
+          <!-- Characteristic H&S S-Curve Bottle Silhouette -->
+          <path d="M 175 78 Q 155 110 155 180 Q 155 260 162 345 Q 162 355 175 355 L 225 355 Q 238 355 238 345 Q 245 260 240 180 Q 235 110 225 78 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+          <!-- Top Blue Swirl -->
+          <path d="M 156 120 Q 200 80 240 130 L 238 180 Q 195 140 155 180 Z" fill="url(#hsBlue)"/>
+
+          <text x="198" y="145" font-family="'Inter', sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#ffffff" text-anchor="middle">head &amp; shoulders</text>
+          <text x="198" y="160" font-family="'Inter', sans-serif" font-size="6.5" font-weight="700" fill="#93c5fd" text-anchor="middle">ANTI-DANDRUFF SHAMPOO</text>
+
+          <!-- Variant Banner -->
+          <rect x="168" y="215" width="64" height="22" rx="4" fill="#0284c7"/>
+          <text x="200" y="229" font-family="'Inter', sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">COOL MENTHOL</text>
+
+          <!-- 30% PCR Badge -->
+          <rect x="170" y="260" width="60" height="18" rx="9" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+          <text x="200" y="272" font-family="'Inter', sans-serif" font-size="7.5" font-weight="800" fill="#065f46" text-anchor="middle">🌱 30% PCR</text>
+
+          <text x="200" y="325" font-family="'Inter', sans-serif" font-size="10" font-weight="800" fill="#0f172a" text-anchor="middle">180 ml</text>
+
+          <!-- Gloss -->
+          <path d="M 164 190 L 168 335" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+        </g>
+
+        <!-- Resin Badge -->
+        <g transform="translate(315, 30)">
+          <polygon points="15,0 30,26 0,26" fill="none" stroke="#005bbb" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="15" y="21" font-family="'Inter', sans-serif" font-size="11" font-weight="900" fill="#005bbb" text-anchor="middle">2</text>
+          <text x="15" y="38" font-family="'Inter', sans-serif" font-size="9" font-weight="800" fill="#005bbb" text-anchor="middle">HDPE</text>
+        </g>
+      </svg>

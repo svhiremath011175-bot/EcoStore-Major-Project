@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgBer" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </radialGradient>
+    <linearGradient id="strawGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="60%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </linearGradient>
+    <linearGradient id="punnetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#e0f2fe" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="punnetShad" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#881337" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="500" height="500" rx="32" fill="url(#bgBer)"/>
+  <ellipse cx="250" cy="430" rx="140" ry="24" fill="#0f172a" opacity="0.1"/>
+  <g filter="url(#punnetShad)">
+    <!-- Clear PET Punnet Base -->
+    <path d="M120,240 L380,240 L355,410 C355,420 340,425 330,425 L170,425 C160,425 145,420 145,410 Z" fill="url(#punnetGrad)" stroke="#38bdf8" stroke-width="2"/>
+    
+    <!-- Fresh Red Strawberries inside -->
+    <!-- Berry 1 -->
+    <path d="M190,260 C160,280 160,330 190,360 C220,330 220,280 190,260 Z" fill="url(#strawGrad)"/>
+    <path d="M180,255 L190,268 L200,255 L190,260 Z" fill="#16a34a"/>
+    <!-- Berry 2 -->
+    <path d="M250,250 C220,270 220,320 250,350 C280,320 280,270 250,250 Z" fill="url(#strawGrad)"/>
+    <path d="M240,245 L250,258 L260,245 L250,250 Z" fill="#16a34a"/>
+    <!-- Berry 3 -->
+    <path d="M310,260 C280,280 280,330 310,360 C340,330 340,280 310,260 Z" fill="url(#strawGrad)"/>
+    <path d="M300,255 L310,268 L320,255 L310,260 Z" fill="#16a34a"/>
+    <!-- Berry 4 front center -->
+    <path d="M250,310 C215,335 215,395 250,420 C285,395 285,335 250,310 Z" fill="url(#strawGrad)"/>
+    <path d="M238,305 L250,320 L262,305 L250,312 Z" fill="#22c55e"/>
+
+    <!-- Clear Clamshell Lid & Highlights -->
+    <path d="M105,220 L395,220 L385,245 L115,245 Z" fill="#ffffff" opacity="0.85" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M110,230 L390,230" stroke="#ffffff" stroke-width="4"/>
+    <path d="M140,260 L140,410" stroke="#ffffff" stroke-width="5" opacity="0.75"/>
+    <path d="M360,260 L360,410" stroke="#ffffff" stroke-width="4" opacity="0.6"/>
+
+    <!-- Brand / Eco Seal Banner -->
+    <rect x="175" y="150" width="150" height="60" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <text x="250" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900" fill="#be123c" text-anchor="middle">FRESH STRAWBERRIES</text>
+    <text x="250" y="194" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">🌱 15g PET #1 Punnet (250g)</text>
+  </g>
+</svg>

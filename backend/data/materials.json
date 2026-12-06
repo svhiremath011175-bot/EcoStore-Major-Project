@@ -1,0 +1,62 @@
+{
+  "PET": {
+    "material": "PET",
+    "name": "Polyethylene Terephthalate",
+    "resinId": "#1",
+    "baseRate": 15.00,
+    "toxicityFactor": 0.05,
+    "maxRecyclabilityDiscount": 5.00,
+    "emissionFactor": 2.15,
+    "description": "Commonly used in soda and water bottles, food jars."
+  },
+  "HDPE": {
+    "material": "HDPE",
+    "name": "High-Density Polyethylene",
+    "resinId": "#2",
+    "baseRate": 18.00,
+    "toxicityFactor": 0.10,
+    "maxRecyclabilityDiscount": 6.00,
+    "emissionFactor": 1.90,
+    "description": "Used for milk jugs, detergent bottles, and shampoo containers."
+  },
+  "PVC": {
+    "material": "PVC",
+    "name": "Polyvinyl Chloride",
+    "resinId": "#3",
+    "baseRate": 45.00,
+    "toxicityFactor": 0.50,
+    "maxRecyclabilityDiscount": 2.00,
+    "emissionFactor": 3.10,
+    "description": "Used in blister packs, hardware packaging, and pipes."
+  },
+  "LDPE": {
+    "material": "LDPE",
+    "name": "Low-Density Polyethylene",
+    "resinId": "#4",
+    "baseRate": 20.00,
+    "toxicityFactor": 0.15,
+    "maxRecyclabilityDiscount": 5.00,
+    "emissionFactor": 2.08,
+    "description": "Used for grocery bags, squeezable bottles, and bread wraps."
+  },
+  "PP": {
+    "material": "PP",
+    "name": "Polypropylene",
+    "resinId": "#5",
+    "baseRate": 22.00,
+    "toxicityFactor": 0.12,
+    "maxRecyclabilityDiscount": 6.00,
+    "emissionFactor": 1.95,
+    "description": "Used for yogurt tubs, bottle caps, medicine bottles, and snack packaging."
+  },
+  "PS": {
+    "material": "PS",
+    "name": "Polystyrene / Styrofoam",
+    "resinId": "#6",
+    "baseRate": 50.00,
+    "toxicityFactor": 0.30,
+    "maxRecyclabilityDiscount": 0.00,
+    "emissionFactor": 3.45,
+    "description": "Used for disposable foam cups, takeout food trays, and packing peanuts."
+  }
+}

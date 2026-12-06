@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f8fafc"/></linearGradient>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.15"/></filter>
+          <linearGradient id="cokeLiquid" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#1c0707"/>
+            <stop offset="35%" stop-color="#3b0f0f"/>
+            <stop offset="70%" stop-color="#2a0808"/>
+            <stop offset="100%" stop-color="#140404"/>
+          </linearGradient>
+          <linearGradient id="cokeRed" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f40009"/>
+            <stop offset="100%" stop-color="#ba0006"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="400" fill="url(#bg)"/>
+        <ellipse cx="200" cy="365" rx="50" ry="12" fill="#94a3b8" opacity="0.25"/>
+
+        <g filter="url(#shadow)">
+          <!-- Red Cap -->
+          <rect x="187" y="60" width="26" height="20" rx="3" fill="url(#cokeRed)"/>
+
+          <!-- Contoured Contour Bottle -->
+          <path d="M 189 80 L 189 105 Q 165 140 162 185 Q 159 230 172 260 Q 164 300 168 345 Q 168 355 178 355 L 222 355 Q 232 355 232 345 Q 236 300 228 260 Q 241 230 238 185 Q 235 140 211 105 L 211 80 Z" fill="url(#cokeLiquid)" stroke="#991b1b" stroke-width="1.5"/>
+
+          <!-- Red Label Wrap -->
+          <path d="M 163 195 Q 200 200 237 195 L 234 250 Q 200 256 166 250 Z" fill="url(#cokeRed)"/>
+
+          <!-- Dynamic Ribbon & Brand Script -->
+          <path d="M 170 238 Q 200 215 230 235" stroke="#ffffff" stroke-width="2.5" fill="none"/>
+          <text x="200" y="222" font-family="'Inter', sans-serif" font-size="14" font-weight="900" font-style="italic" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">Coca-Cola</text>
+          <text x="200" y="247" font-family="'Inter', sans-serif" font-size="6" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">ORIGINAL TASTE • 500ml</text>
+
+          <!-- Bottle Gloss -->
+          <path d="M 170 115 Q 166 170 170 200" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 172 270 L 174 340" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+        </g>
+
+        <!-- Resin Badge -->
+        <g transform="translate(315, 30)">
+          <polygon points="15,0 30,26 0,26" fill="none" stroke="#f40009" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="15" y="21" font-family="'Inter', sans-serif" font-size="11" font-weight="900" fill="#f40009" text-anchor="middle">1</text>
+          <text x="15" y="38" font-family="'Inter', sans-serif" font-size="9" font-weight="800" fill="#f40009" text-anchor="middle">PET</text>
+        </g>
+      </svg>

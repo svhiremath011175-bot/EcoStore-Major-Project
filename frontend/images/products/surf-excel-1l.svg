@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f8fafc"/></linearGradient>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#0f172a" flood-opacity="0.16"/></filter>
+          <linearGradient id="surfGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="50%" stop-color="#0369a1"/>
+            <stop offset="100%" stop-color="#1e3a8a"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="400" fill="url(#bg)"/>
+        <ellipse cx="200" cy="368" rx="65" ry="14" fill="#94a3b8" opacity="0.25"/>
+
+        <g filter="url(#shadow)">
+          <!-- Measuring Cap on Left -->
+          <path d="M 160 52 L 188 52 L 188 78 L 160 78 Z" fill="#ec4899" stroke="#db2777" stroke-width="1.5"/>
+
+          <!-- Heavy Detergent Jug with Handle -->
+          <path d="M 160 78 L 160 110 Q 140 140 140 180 L 140 340 Q 140 355 155 355 L 245 355 Q 260 355 260 340 L 260 180 Q 260 110 200 90 L 188 78 Z" fill="url(#surfGrad)" stroke="#0369a1" stroke-width="2"/>
+
+          <!-- Handle Hole -->
+          <path d="M 215 130 Q 235 140 235 210 Q 235 240 215 245 Q 225 210 225 150 Z" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+
+          <!-- Front Label -->
+          <rect x="148" y="180" width="75" height="95" rx="8" fill="#ffffff"/>
+          <text x="185" y="205" font-family="'Inter', sans-serif" font-size="13" font-weight="900" font-style="italic" fill="#e11d48" text-anchor="middle">Surf excel</text>
+          <text x="185" y="218" font-family="'Inter', sans-serif" font-size="8.5" font-weight="800" fill="#0284c7" text-anchor="middle">MATIC LIQUID</text>
+          <text x="185" y="230" font-family="'Inter', sans-serif" font-size="6.5" font-weight="700" fill="#64748b" text-anchor="middle">Top Load • 1 Litre</text>
+
+          <!-- 100% PCR Recycled Badge -->
+          <rect x="153" y="242" width="65" height="24" rx="6" fill="#10b981"/>
+          <text x="185" y="254" font-family="'Inter', sans-serif" font-size="7.5" font-weight="900" fill="#ffffff" text-anchor="middle">100% PCR</text>
+          <text x="185" y="262" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#ecfdf5" text-anchor="middle">RECYCLED HDPE</text>
+
+          <!-- Gloss -->
+          <path d="M 148 135 L 148 335" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
+        </g>
+
+        <!-- Resin Badge -->
+        <g transform="translate(315, 30)">
+          <polygon points="15,0 30,26 0,26" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="15" y="21" font-family="'Inter', sans-serif" font-size="11" font-weight="900" fill="#10b981" text-anchor="middle">2</text>
+          <text x="15" y="38" font-family="'Inter', sans-serif" font-size="9" font-weight="800" fill="#10b981" text-anchor="middle">HDPE</text>
+        </g>
+      </svg>
